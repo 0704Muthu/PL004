@@ -1,0 +1,115 @@
+[
+  {
+    "description": "    As a user\n    I want to log in using my Facebook account\n    So that I can access the application easily",
+    "elements": [
+      {
+        "description": "",
+        "id": "facebook-login;facebook-login",
+        "keyword": "Scenario",
+        "line": 6,
+        "name": "Facebook login",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "the user is on the login page",
+            "match": {
+              "location": "stepDefinition\\fbstep.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4838499699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "the user clicks on the \"Login with Facebook\" button",
+            "match": {
+              "location": "stepDefinition\\fbstep.js:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4060999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "the user should be redirected to the Facebook login page",
+            "match": {
+              "location": "stepDefinition\\fbstep.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9065899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "the user enters valid Facebook credentials",
+            "match": {
+              "location": "stepDefinition\\fbstep.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 146434299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "the user clicks on the \"Log In\" button",
+            "match": {
+              "location": "stepDefinition\\fbstep.js:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1325929300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "the user should be redirected back to the application",
+            "match": {
+              "location": "stepDefinition\\fbstep.js:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4007842700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "the user should be logged in successfully",
+            "match": {
+              "location": "stepDefinition\\fbstep.js:42"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8277099
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "facebook-login",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Facebook Login",
+    "tags": [],
+    "uri": "feature\\fblogin.feature"
+  }
+]
